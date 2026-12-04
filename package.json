@@ -1,5 +1,5 @@
 {
-  "name": "frontend-dev-toolkit",
+  "name": "frontend-devtools-browser-extension",
   "version": "1.0.0",
   "description": "An all-in-one frontend developer toolkit browser extension (MV3).",
   "type": "module",
