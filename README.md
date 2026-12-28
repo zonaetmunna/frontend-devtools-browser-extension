@@ -8,6 +8,13 @@ A Chrome / Edge extension (Manifest V3) that puts 21 frontend developer tools in
   <img src="Screenshot%202026-07-05%20014346.png" alt="JSON Formatter tool" width="260" />
 </p>
 
+## Status
+
+Active, v1.0.0. Not published to the Chrome Web Store yet (store kit in [DEPLOY.md](DEPLOY.md)).
+
+- All 21 tools are built. Tested by hand only (steps in [TESTING.md](TESTING.md)); no automated tests.
+- Chrome and Edge only (side panel API, version 114+).
+
 ## Features
 
 **21 tools in 4 categories** (from [`src/sidepanel/registry.ts`](src/sidepanel/registry.ts)):
@@ -83,13 +90,17 @@ src/
 scripts/generate-icons.mjs # dependency-free PNG icon generator
 ```
 
-More docs: [TESTING.md](TESTING.md) (manual test checklist for every tool), [DEPLOY.md](DEPLOY.md) (store packaging notes), [PRIVACY.md](PRIVACY.md).
+More docs: [docs/how-to-run.md](docs/how-to-run.md) (install, load, build, troubleshooting), [TESTING.md](TESTING.md) (manual test checklist for every tool), [DEPLOY.md](DEPLOY.md) (store packaging notes), [PRIVACY.md](PRIVACY.md).
 
 ## Getting started
 
-Prerequisites: Node.js 18+ and Chrome or Edge.
+Prerequisites: Node.js 18+ (Node 20 LTS recommended), npm, and Chrome or Edge 114+.
+
+Environment variables: none.
 
 ```bash
+git clone git@github.com:zonaetmunna/frontend-devtools-browser-extension.git
+cd frontend-devtools-browser-extension
 npm install
 npm run dev         # dev build into dist/ with HMR
 npm run build       # type-check + production build into dist/
